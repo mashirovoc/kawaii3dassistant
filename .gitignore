@@ -1,0 +1,21 @@
+/target
+
+# Local dependencies and generated files
+node_modules/
+target/
+.astro/
+.wrangler/
+.gradle/
+.hallmark/
+.claude/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+desktop.ini
+Thumbs.db
+/models/qwen3-4b.gguf
+/models/kokoro/model.onnx
+/models/sensevoice/model.onnx
+/tools/llama/
+/tools/server.log

@@ -1,0 +1,4 @@
+Python=パイソン
+Rust=ラスト
+GitHub=ギットハブ
+Claude=クロード
